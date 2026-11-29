@@ -122,11 +122,6 @@ The plugs in the back of the instrument cluster are all MULTILOCK 040 II connect
 
 ---
 
-> Information is specific to low model clusters due to project only involving 1 S1 Forte cluster and 1 S1 Pursuit cluster to date
-{: .block-note}
-
----
-
 ### 12 way plug - top plug behind fuel gauge side of cluster
 
 | Name | Product Number | Notes |
