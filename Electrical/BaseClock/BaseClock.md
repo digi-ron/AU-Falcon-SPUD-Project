@@ -118,24 +118,21 @@ The following information assumes you are looking at the connector on the back o
 
 ### Series 1
 
-> Not confirmed accurate at time of writing. The following information is based on a Non-AU Falcon parts listing and is yet to be confirmed
-{: .block-warning}
-
-<!-- TODO confirm this - based on mustang clock ebay listing currently -->
-
 | Pin | Function | Notes |
 | --- | --- | --- |
-| 01 | | |
-| 02 | | |
-| 03 | GND | |
-| 04 | 12v + | |
-| 05 | Headlight trigger | |
-| 06 | | |
-| 07 | Illumination (+ assumed) | |
-| 08 | Headlight trigger | |
+| 01 | N/a | not used |
+| 02 | GND | |
+| 03 | IGN + | |
+| 04 | Illumination + | |
+| 05 | Headlight trigger | Short to GND for full brightness, or +12v for dim |
+| 06 | Memory + | |
+| 07 | N/a | not used |
+| 08 | N/a | not used |
 
 > Information Sources:
-> - [eBay](../../Credits.md#sources)
+> - Physical Inspection (1x S1 AU XR6 Clock)
+> - Internet information:
+>   - A reference diagram was found strewn across forums for almost all [associated vehicles](#other-models). The "most original" source found was [A Supermotors image upload collection originally from crownvic.net member "Drock96marquis"](https://www.supermotors.net/registry/media/293173)
 {: .info-sources}
 
 ### Series 2-3
