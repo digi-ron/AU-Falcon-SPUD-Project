@@ -18,7 +18,7 @@ This trim piece sits behind the rear doors on the exterior of the vehicle, on bo
 
 ## 3D Printing a replacement trim piece
 
-Should you need a cheaply created replacement for these trim pieces, or you require a base for any potential modifications you would like to make to this, a 3D model can be found on GitHub, [HERE](https://github.com/digi-ron/AU-Falcon-Wagon-C-Trim), however this model is released under an open license and can be modified using any 3D modelling software capable of importing STL files.
+Should you need a cheaply created replacement for these trim pieces, or you require a base for any potential modifications you would like to make to this, a 3D model can be found [HERE](./wagon-trim.zip).
 
 > This model is made completely from scratch due to the lack of complexity in the original part. This part should be accurate and has been test fit on a station wagon as a precaution
 >
@@ -26,9 +26,6 @@ Should you need a cheaply created replacement for these trim pieces, or you requ
 > - [Ender 3 V3 KE](../../Credits.md#software--hardware) (3D printer):
 >   - Material used: ASA
 >   - Supports: no (printed face down)
-
-> In the interest of this projects vision, the published STL files are stored on this website as a backup [HERE](./wagon-trim.zip). *Last synced - 03/06/26*
-{: .block-note}
 
 ![3D printed trim piece fitted](./wagon-c-pillar-trim-pla.jpg)
 

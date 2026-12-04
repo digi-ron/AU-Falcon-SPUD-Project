@@ -24,7 +24,7 @@ Identifying factors:
 
 A basic 3D model is below, for the purposes of blanking out the centre ashtray to be a flat panel. This model was designed with further modifications in mind: if 3D printed, this can be printed with a high density and drilled as needed for buttons, switches etc., or the model itself can be modified to suit other purposes such as gauge holders.
 
-Should you block out a Series 1 centre ashtray, you can use the scanned and modified 3D model found on GitHub, [HERE](https://github.com/digi-ron/AU-Falcon-S1-CentreAshtray-Blank)
+Should you want to block out a Series 1 centre ashtray, you can use the scanned and modified 3D model found [HERE](./ashtray.stl)
 
 > This model is a modified scan of an original part. The following tools and settings were used. Physically this should match all dimensions of the original ashtray, however there are some imperfections in non-visible parts of the model, caused by the relative inexperience of the author. Regardless, this should be "showroom ready" once installed:
 >
@@ -38,9 +38,6 @@ Should you block out a Series 1 centre ashtray, you can use the scanned and modi
 >   - Notes: Printed horizontally for decreased printing lines, printer modified for high temperature printing material.
 > - Fitting note: The clip on the top of the assembly is purposely taller to allow for tighter fitment, as it will not be frequently removed in theory. Note this may cause strain on the small metal clip on the centre dash if this is removed and reinstalled regularly as a result.
 > - Additional: gauge holes could be modified into the model, but note that for a 52mm gauge, the centre dash would need material removed (at the top of the ashtray hole) to to accommodate, as the space that the ashtray goes into is not tall enough by itself. Alternatively material can be added on an angle, which matches designs of certain aftermarket parts from the time
-
-> In the interest of this projects vision, the published STL file is stored on this website as a backup [HERE](./ashtray.stl). *Last synced - 03/03/26*
-{: .block-note}
 
 ### Series 2-3 Low Model
 

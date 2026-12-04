@@ -224,7 +224,7 @@ Simply fitting the buttons from a high model into a low model S1 vehicle can be 
 
 ### 3D Printing a 3 Button Fascia
 
-Should you wish to add 2 additional factory buttons, without the need to drill additional holes in the existing fascia, you can use the rudimentary 3D model found on GitHub, [HERE](https://github.com/digi-ron/AU-Falcon-S1-CentrePanel-3Hole). This model is released under an open license and can be modified using any 3D modelling software capable of importing STL files.
+Should you wish to add 2 additional factory buttons, without the need to drill additional holes in the existing fascia, you can use the rudimentary 3D model [HERE](./centrepanel.stl).
 
 > This model is a modified scan of an original fascia. The following tools and settings were used, however due to the relative inexperience of the author and the relatively low-quality equipment used, this is a functional, but possibly not "showroom ready", model.:
 >
@@ -237,9 +237,6 @@ Should you wish to add 2 additional factory buttons, without the need to drill a
 >   - Supports: yes
 >   - Notes: Printed vertically for decreased printing lines
 > - Fitting note: Installation should be done with the driver side clips first, then by pushing the passenger side clips in after. Fitment once installed should be similar to factory parts, however note that there is additional space for the button holes, to allow for printing tolerances
-
-> In the interest of this projects vision, the published STL file is stored on this website as a backup [HERE](./centrepanel.stl). *Last synced - 28/08/26*
-{: .block-note}
 
 ![3D printed fascia](./3d-print-cover.jpg)
 
