@@ -9,7 +9,7 @@
             "cwd": "${workspaceFolder}"
         },
         {
-            "name": "Verify Integrity",
+            "name": "Verify Site Integrity (local)",
             "type": "PowerShell",
             "request": "launch",
             "script": "${workspaceFolder}/_scripts/site-integrity.ps1",
