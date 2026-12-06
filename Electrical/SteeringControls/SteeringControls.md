@@ -89,7 +89,7 @@ The following notes assume pin numbers where you are looking at the steering whe
 {: .block-note}
 
 ## 3D Printing steering wheel control housings
-Due to the fragility of these components, there is likely to come a time where buying original parts, even through the second hand market, will become non-viable. To reduce the need for complete parts to a requirement for the original PCB(s) for people only interested in the functionality of the buttons, A rudimentary 3D model can be found [HERE](./steering-controls.zip).
+Due to the fragility of these components, there is likely to come a time where buying original parts, even through the second hand market, will become non-viable. To reduce the need for complete parts, A rudimentary 3D model can be found [HERE](./steering-controls.zip), although it should be noted that an original working PCB is still required from the broken housing it is replacing.
 
 > This model is made completely from scratch, as [SPUD](../../Disclaimer.md#spud) had no casing left to scan or replicate. As many measurements as possible have been taken along with multiple test fits, however due to the relative inexperience of the author and the relatively low-quality equipment used, this is a functional, but not "showroom ready", model.:
 >
