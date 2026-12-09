@@ -34,3 +34,19 @@ An important note on cleaning the components in the throttle body area of the en
 - Brake cleaner
 - Paper towels
 - Cotton swabs (if really required)
+
+## 3D Model - ISC Blanking plate
+
+In an emergency scenario, a ISC blanking plate could be printed using a 3D printer
+
+### Disclaimers
+
+> The only tested configuration for this model was [SPUD](../../Disclaimer.md#spud), and as such, configurations outside of its specific configuration is **UNTESTED**. In SPUD, this model resulted in a idle RPM of approximately 700 RPM. The model has been kept simple by design to allow for modification should it be needed
+{: .block-note}
+
+> This part is **NOT** extensively tested, and is only to be considered a stop-gap solution while a replacement ISC is sourced
+{: .block-warning}
+
+### Model File
+
+The model for blanking off the ISC on the base I6 motor can be found [HERE](../../assets/models/isc-blank.stl)
