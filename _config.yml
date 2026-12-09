@@ -32,6 +32,7 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+  - wip/.git/
 
 # set layouts for all md files
 defaults:
