@@ -8,6 +8,18 @@
             "page": "/Body/CentreDashAshtray/CentreDashAshtray.html#3d-model---face-replacement"
         },
         {
+            "filename": "clock-blank-s1.stl",
+            "name": "Clock prototype blank",
+            "description": "Clock blank model, Series 1 only",
+            "page": "/Electrical/BaseClock/BaseClock.html#3d-model-prototype-blanks"
+        },
+        {
+            "filename": "clock-blank-s2.stl",
+            "name": "Clock prototype blank",
+            "description": "Clock blank model, Series 2-3",
+            "page": "/Electrical/BaseClock/BaseClock.html#3d-model-prototype-blanks"
+        },
+        {
             "filename": "centrepanel-s1-low.stl",
             "name": "Centre button panel",
             "description": "3 hole button panel. Series 1 Low models only",
