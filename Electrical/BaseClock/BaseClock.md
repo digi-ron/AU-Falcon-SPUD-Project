@@ -148,6 +148,25 @@ The following information assumes you are looking at the connector on the back o
 | 07 | Illumination (+ assumed) | |
 | 08 | Headlight trigger | |
 
+## 3D Model Prototype Blanks
+
+Should you need basic examples of the dimensions of the base clocks for the AU Falcon, the models below may be used.
+
+> These 3D models are not functional in *any* way. They are simply placeholder models with basic dimensions, which should allow for modification should you wish to make them using an external program:
+>
+> - [Trimble Sketchup Make 2017](../../Credits.md#software--hardware) (modelling software)
+> - [Ender 3 V3 KE](../../Credits.md#software--hardware) (3D printer):
+>   - Material used: PLA (ASA compatible)
+>   - Supports: yes
+
+### Series 1
+
+For the Series 1 Base Clock, please use the model [HERE](../../assets/models/clock-blank-s1.stl)
+
+### Series 2-3
+
+For the Series 2-3 Base Clock, please use the model [HERE](../../assets/models/clock-blank-s2.stl)
+
 ## Series 2-3 - Replacing the Cover on the Digital Clock
 
 If you own a Series 2-3 digital clock that has failed electrically, and due to external factors only have access to a later Ford Australia Model digital clock with larger buttons, the existing AU Falcon clock surround can be used with the internals of the newer electrics. Follow the instructions below to replace the clock surround:
