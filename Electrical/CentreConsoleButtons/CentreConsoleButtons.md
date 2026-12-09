@@ -224,7 +224,7 @@ Simply fitting the buttons from a high model into a low model S1 vehicle can be 
 
 ### 3D Printing a 3 Button Fascia
 
-Should you wish to add 2 additional factory buttons, without the need to drill additional holes in the existing fascia, you can use the rudimentary 3D model [HERE](./centrepanel.stl).
+Should you wish to add 2 additional factory buttons, without the need to drill additional holes in the existing fascia, you can use the rudimentary 3D model [HERE](../../assets/models/centrepanel-s1-low.stl).
 
 > This model is a modified scan of an original fascia. The following tools and settings were used, however due to the relative inexperience of the author and the relatively low-quality equipment used, this is a functional, but possibly not "showroom ready", model.:
 >

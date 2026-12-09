@@ -24,7 +24,7 @@ Identifying factors:
 
 A basic 3D model is below, for the purposes of blanking out the centre ashtray to be a flat panel. This model was designed with further modifications in mind: if 3D printed, this can be printed with a high density and drilled as needed for buttons, switches etc., or the model itself can be modified to suit other purposes such as gauge holders.
 
-Should you want to block out a Series 1 centre ashtray, you can use the scanned and modified 3D model found [HERE](./ashtray.stl)
+Should you want to block out a Series 1 centre ashtray, you can use the scanned and modified 3D model found [HERE](../../assets/models/ashtray-s1.stl)
 
 > This model is a modified scan of an original part. The following tools and settings were used. Physically this should match all dimensions of the original ashtray, however there are some imperfections in non-visible parts of the model, caused by the relative inexperience of the author. Regardless, this should be "showroom ready" once installed:
 >

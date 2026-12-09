@@ -216,6 +216,10 @@
             "title": "Miscellaneous",
             "items": [
                 {
+                    "title": "3D Model Hub",
+                    "url": "/Miscellaneous/3DModelHub/3DModelHub.html"
+                },
+                {
                     "title": "Common Faults",
                     "url": "/Miscellaneous/CommonFaults/CommonFaults.html"
                 },

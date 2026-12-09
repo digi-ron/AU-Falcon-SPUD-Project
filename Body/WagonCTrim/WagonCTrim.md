@@ -18,7 +18,7 @@ This trim piece sits behind the rear doors on the exterior of the vehicle, on bo
 
 ## 3D Printing a replacement trim piece
 
-Should you need a cheaply created replacement for these trim pieces, or you require a base for any potential modifications you would like to make to this, a 3D model can be found [HERE](./wagon-trim.zip).
+Should you need a cheaply created replacement for these trim pieces, or you require a base for any potential modifications you would like to make to this, a 3D model can be found [HERE](../../assets/models/wagon-trim.zip).
 
 > This model is made completely from scratch due to the lack of complexity in the original part. This part should be accurate and has been test fit on a station wagon as a precaution
 >

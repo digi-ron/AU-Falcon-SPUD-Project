@@ -1,0 +1,37 @@
+---
+layout: default
+hideTOC: true
+hidePrint: true
+description: "Central 3D Model Hub"
+title: "3D Model Hub"
+---
+<!--standard HTML format not required as this is a partial render within the layouts/default.html file-->
+<!--file not generated using markdown as mostly templated required more HTML tags than markdown syntax to make functional-->
+<!-- style tag added as multiple titles used -->
+<style>
+    .h1 {
+        display: none
+    }
+</style>
+
+<p class="maintitle">3D Model Hub</p>
+<p>Below is the collection of 3D models available throughout the site</p>
+
+<table class="full-width-table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Link</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for model in site.data.models.modelInformation %}
+        <tr>
+            <td><a href="{{ model.page | relative_url }}">{{ model.name }}</a></td>
+            <td>{{ model.description }}</td>
+            <td><a href="{{ '/assets/models/' | relative_url }}{{ model.filename }}">{{ model.filename }}</a></td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>

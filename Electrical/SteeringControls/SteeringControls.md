@@ -89,7 +89,7 @@ The following notes assume pin numbers where you are looking at the steering whe
 {: .block-note}
 
 ## 3D Printing steering wheel control housings
-Due to the fragility of these components, there is likely to come a time where buying original parts, even through the second hand market, will become non-viable. To reduce the need for complete parts, A rudimentary 3D model can be found [HERE](./steering-controls.zip), although it should be noted that an original working PCB is still required from the broken housing it is replacing.
+Due to the fragility of these components, there is likely to come a time where buying original parts, even through the second hand market, will become non-viable. To reduce the need for complete parts, A rudimentary 3D model can be found [HERE](../../assets/models/steering-controls.zip), although it should be noted that an original working PCB is still required from the broken housing it is replacing.
 
 > This model is made completely from scratch, as [SPUD](../../Disclaimer.md#spud) had no casing left to scan or replicate. As many measurements as possible have been taken along with multiple test fits, however due to the relative inexperience of the author and the relatively low-quality equipment used, this is a functional, but not "showroom ready", model.:
 >
@@ -97,7 +97,7 @@ Due to the fragility of these components, there is likely to come a time where b
 > - [Ender 3 V1](../../Credits.md#software--hardware) (3D printer):
 >   - Material used: ASA
 >   - Supports: yes
->   - Notes: Files last printed and fitted July 3rd 2024. produced item has yet to fail as of June 2026. Single screw useful for secure fitment but not required, as it should friction-fit reasonably tightly
+>   - Notes: Files last printed and fitted July 3rd 2024. produced item has yet to fail as of December 2026. Single screw useful for secure fitment but not required, as it should friction-fit reasonably tightly
 {: .block-note}
 
 ## Steering control wiring
