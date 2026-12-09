@@ -14,16 +14,16 @@
             "page": "/Electrical/CentreConsoleButtons/CentreConsoleButtons.html#3d-printing-a-3-button-fascia"
         },
         {
-            "filename": "wagon-trim.zip",
-            "name": "Wagon Body C-Pillar trim",
-            "description": "C-Pillar external trim, Wagon body only",
-            "page": "/Body/WagonCTrim/WagonCTrim.html#3d-printing-a-replacement-trim-piece"
-        },
-        {
             "filename": "steering-controls.zip",
             "name": "Steering controls",
             "description": "Steering controls model",
             "page": "/Electrical/SteeringControls/SteeringControls.html#3d-printing-steering-wheel-control-housings"
+        },
+        {
+            "filename": "wagon-trim.zip",
+            "name": "Wagon Body C-Pillar trim",
+            "description": "C-Pillar external trim, Wagon body only",
+            "page": "/Body/WagonCTrim/WagonCTrim.html#3d-printing-a-replacement-trim-piece"
         }
     ]
 }
