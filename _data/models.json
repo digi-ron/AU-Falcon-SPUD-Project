@@ -26,6 +26,12 @@
             "page": "/Electrical/CentreConsoleButtons/CentreConsoleButtons.html#3d-printing-a-3-button-fascia"
         },
         {
+            "filename": "isc-blank.stl",
+            "name": "ISC blank",
+            "description": "Idle Speed Controller (ISC) blank model",
+            "page": "/Engine/ISC/ISC.html#3d-model---isc-blanking-plate"
+        },
+        {
             "filename": "steering-controls.zip",
             "name": "Steering controls",
             "description": "Steering controls model",
