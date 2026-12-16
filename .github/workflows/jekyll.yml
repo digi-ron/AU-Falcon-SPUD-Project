@@ -70,14 +70,17 @@ jobs:
         run: mv 127.0.0.1:4000/AU-Falcon-SPUD-Project staticsite
       - name: zip folder
         run: cd staticsite && zip -r SPUD-offline.zip *
+      - name: Get release date
+        id: date
+        run: echo "date=$(date +'%y%m%d')" >> "$GITHUB_OUTPUT"
       - name: Create Release
         id: create_release
         uses: actions/create-release@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          tag_name: ${{ github.run_id}}
-          release_name: Release ${{ github.sha }}
+          tag_name: ${{ github.run_id }}
+          release_name: Release ${{ steps.date.outputs.date }}
           body: Basic HTML dump of the site. Note that theming uses a fallback stylesheet. release is only intended as a "lifeboat" in case the site goes down or the project is deleted
           draft: false
           prerelease: false
